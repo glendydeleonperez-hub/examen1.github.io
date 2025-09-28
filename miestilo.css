@@ -1,0 +1,196 @@
+/*establece estilo a la cabecera*/
+header{
+    background-color:rgb(252, 251, 251); /* color de fondo de la cabecera */
+    padding: 1%; /* espacio interno */
+    text-align: center; /* aliniacion del texto */
+    border-top: 10px solid rgb(241, 151, 192); /*color de ancho dle borde*/
+    border-bottom: 10px solid rgb(223, 117, 166); /* color y ancho del borde */
+    color: rgb(238, 116, 191);
+}
+
+/*establece estilo a la imagen*/
+.imagen-intine{
+    width: 100px; /*ancho de la imagen*/
+    height: auto; /*alto de la imagen que se adapta a lo ancho*/
+    float: right; /*ubicacion de la imagen*/
+    display: inline; /*se muestra en la misma linea que la cabecera*/
+    margin-right: 10px; /*margenes dentro de la cabecera*/
+    margin-top: 5px; /*margen dentro de la cabecera*/
+}
+
+
+/*estilo para la barra de navegacion*/
+.navbar ul {
+    background-color: rgb(238, 123, 180);
+    list-style: none; /* Elimina los marcadores de la lista */
+    display: flex; /* Flexbox para organizar los elementos de manera flexible */
+    gap: 15px;
+    justify-content: center; /* Centra los botones en la barra */
+    padding: 0; /* Espacio interno */
+    margin: 0; /* Márgenes entre la barra y el header */
+}
+
+.navbar li a.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background:rgb(241, 151, 192);
+    color:white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.navbar li a.btn:hover{
+    background:rgb(244, 95, 162);
+}
+
+.contenedor{
+    display:flex;
+    width:100vw;}
+
+.articulo{
+    background-color:lightpink;
+    flex:3;
+    padding:20px;}
+
+.pie{
+    background-color:hotpink;}
+
+.propaganda{
+    background-color:rgb(253, 115, 179);
+    flex:1;
+    padding:20px;}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ed87bf;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+body.pagina-colores{
+    background-color:#f4add4;
+}
+body.pagina-colores h1 {
+    color: #000000;
+    text-align: center;
+}
+body.pagina-colores p {
+    padding: 20px;
+    background-color: #fde6f2;
+    border-radius: 10px;
+    width: 80%;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+#imagen-colores {
+    width: 300px;
+    border: 3px dashed rgb(250, 250, 250);
+    padding: 10px;
+    background-color: #fa97b8;
+    display: block;
+    margin: 20px auto;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ed87bf;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+body.pag-carac{
+    background-color:#f4add4;
+}
+body.pagina-carac h1 {
+    color: #000000;
+    text-align: center;
+}
+body.pag-carac p {
+    padding: 20px;
+    background-color: #fde6f2;
+    border-radius: 10px;
+    width: 80%;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+
+#imagen-carac {
+    width: 300px;
+    border: 3px dashed rgb(250, 250, 250);
+    padding: 10px;
+    background-color: #fa97b8;
+    display: block;
+    margin: 20px auto;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ed87bf;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+body.pag-origen{
+    background-color:#f4add4;
+}
+body.pag-origen h1 {
+    color: #000000;
+    text-align: center;
+}
+body.pag-origen p {
+    padding: 20px;
+    background-color: #fde6f2;
+    border-radius: 10px;
+    width: 80%;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+
+#imagen-origen {
+    width: 300px;
+    border: 3px dashed rgb(250, 250, 250);
+    padding: 10px;
+    background-color: #fa97b8;
+    display: block;
+    margin: 20px auto;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ed87bf;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+body.pag-tipos{
+    background-color:#f4add4;
+}
+body.pag-tipos h1 {
+    color: #000000;
+    text-align: center;
+}
+body.pag-tipos p {
+    padding: 20px;
+    background-color: #fde6f2;
+    border-radius: 10px;
+    width: 80%;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+
+.contenedor-imagenes {
+    display: flex;
+    justify-content: center; /* centra horizontalmente */
+    gap: 20px; /* espacio entre imágenes */
+    flex-wrap: wrap; /* permite que se acomoden en pantalla pequeña */
+}
+
+/* Ya tienes estos estilos, los mantienes */
+#imagen-tipo,
+#imagen-tigre {
+    width: 300px;
+    border: 3px dashed rgb(250, 250, 250);
+    padding: 10px;
+    background-color: #fa97b8;
+    display: block;
+    margin: 0; /* Quitamos margin: auto para permitir alineación horizontal */
+}
